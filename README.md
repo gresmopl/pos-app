@@ -8,7 +8,7 @@ System POS (Point of Sale) dla meskich salonow fryzjerskich. Obsluga sprzedazy u
 - **UI:** Mantine UI (wielomotywowa architektura)
 - **Routing:** React Router v7 (SPA)
 - **Backend/Baza:** Supabase (PostgreSQL + Auth + Realtime) — Faza 2
-- **Hosting:** GitHub Pages + Vercel (oba z main)
+- **Hosting:** GitHub Pages (z main); kopia na Vercelu tylko przekierowuje (`vercel.json`)
 
 ## Uruchomienie
 
@@ -45,10 +45,10 @@ src/
 
 ## Branche
 
-| Branch | Srodowisko            | Cel                |
-| ------ | --------------------- | ------------------ |
-| `main` | GitHub Pages + Vercel | Stabilna wersja    |
-| `dev`  | Lokalne testowanie    | Rozwoj, testowanie |
+| Branch | Srodowisko         | Cel                |
+| ------ | ------------------ | ------------------ |
+| `main` | GitHub Pages       | Stabilna wersja    |
+| `dev`  | Lokalne testowanie | Rozwoj, testowanie |
 
 ## Jakosc kodu
 
