@@ -1,6 +1,4 @@
 {
   "buildCommand": "tsc --noEmit && vite build --mode development",
-  "redirects": [
-    { "source": "/(.*)", "destination": "https://gresmopl.github.io/pos-app/", "permanent": false }
-  ]
+  "rewrites": [{ "source": "/((?!assets/).*)", "destination": "/index.html" }]
 }
